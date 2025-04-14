@@ -56,24 +56,25 @@
 
 <br>
 
-### 시스템 구성도
+### Architecture
 
 <img width="914" alt="스크린샷 2025-04-14 15 01 40" src="https://github.com/user-attachments/assets/d587c534-a484-4909-8cdb-9646a61a6f9f" />
 
-<br>
+<br><br>
 
 ### Usecase
 
 <img width="586" alt="스크린샷 2025-04-14 15 02 05" src="https://github.com/user-attachments/assets/e4ddab4d-cc42-4c5f-8958-7dfbd75316e2" />
 
-<br>
+<br><br>
 
 ### ERD
 
 <img width="874" alt="스크린샷 2025-04-14 15 04 17" src="https://github.com/user-attachments/assets/445a74e6-18b9-41e9-bf19-249cf72397bc" />
 
+<br><br>
 
-### 주요 흐름
+### Sequence
 
 ![Pasted image 20250410154156](https://github.com/user-attachments/assets/7fedebd3-7fac-4d9b-a4e6-b979811428a9)
 
@@ -81,6 +82,8 @@
 <br>
 
 ### 사용기술
+
+<br><br>
 
 
 ---
@@ -105,21 +108,11 @@
 | **2025.06**<br>(예정) | - 최종 디버깅 및 안정화 작업<br>- 시연 영상 제작<br>- 최종 발표 준비                                                                       |
 
 
-
 ---
 
 <br>
 
-## 5. ⚙️ 세부 개발 내용
-
-
-<br>
-
----
-
-<br>
-
-## 6. 💡 마케팅 및 차별성
+## 5. 💡 마케팅 및 차별성
 
 <br>
 
@@ -149,19 +142,26 @@
 
 <br>
 
-## 7. 📦 최종 결과물
+## 6. 📦 최종 결과물
+
+https://bookcard.site/
 
 ### 카드뉴스 예시
 
-(스크린샷 삽입)
+<img width="540" alt="스크린샷 2025-04-14 15 12 05" src="https://github.com/user-attachments/assets/f7a28b1d-9fb4-4995-9325-2c208d840f09" />
+
+<img width="538" alt="스크린샷 2025-04-14 15 12 12" src="https://github.com/user-attachments/assets/608eb35b-84ad-4895-be77-ebf398340f5b" />
+
+<img width="538" alt="스크린샷 2025-04-14 15 12 19" src="https://github.com/user-attachments/assets/22b81a66-26f9-4dc1-870e-e068a974aa57" />
+
 
 <br>
 
 ### 주요 기능 요약
 
 - 책 검색 및 자동 카드뉴스 생성
-- 카드 저장/다운로드 기능
-- 사용자 라이브러리 기능 (마이페이지)
+- 카드 공유 기능
+- 라이브러리 기능
 
 <br>
 
@@ -169,7 +169,7 @@
 
 <br>
 
-## 8. 📁 부록
+## 7. 📁 부록
 
 <br>
 
