@@ -137,13 +137,15 @@
 
 - SNS(인스타그램) 계정 운영 
 
-![[Pasted image 20250411192810.png]]
+![IMG_5AC0CC472A34-1](https://github.com/user-attachments/assets/72f3cda8-e0df-4df6-b407-60834486eaf0)
+
 
 <br>
 
 - 출판사 대상 B2B 협업 제안
 
-![[Pasted image 20250411192740.png]]
+![image](https://github.com/user-attachments/assets/600e4937-0746-4768-8018-036abc7e8cbb)
+
 
 <br>
 
