@@ -5,8 +5,6 @@
 
 ## 결과 웹페이지
 
-<br>
-
 https://bookcard.site/
 
 <img width="600" alt="스크린샷 2025-04-14 15 29 35" src="https://github.com/user-attachments/assets/1f1a03b6-010c-4cf6-b5db-ca56df0e5e5d" />
