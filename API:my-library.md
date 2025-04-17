@@ -3,8 +3,8 @@
 <br>
 
 ### 설명
-사용자가 생성한 책 카드들을 썸네일 리스트 형태로 조회하는 API입니다.
-React의 MyLibraryPage에서 사용되며, 책을 클릭하면 /api/book/:id로 연결됩니다.
+사용자가 생성한 책 카드들을 썸네일 리스트 형태로 조회하는 API입니다. <br>
+`MyLibraryPage`에서 사용되며, 책을 클릭하면 /api/book/:id로 연결됩니다.
 
 <br>
 
