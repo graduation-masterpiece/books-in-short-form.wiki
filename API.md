@@ -47,7 +47,7 @@ https://bookcard.site/api
 ### 📂 상세 API 페이지 보기 
 
 
-- 📚 /api/book-cards
+- [📚 /api/book-cards](./api-book-cards)
 - 📖 /api/book/:id
 - 🗃️ /api/my-library
 - ✏️ /api/book
