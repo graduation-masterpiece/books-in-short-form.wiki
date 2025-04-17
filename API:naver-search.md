@@ -49,10 +49,23 @@ GET /api/naver-search?query=사피엔스&display=5&start=1
 
 ### 필드설명
 
-<head></head>
+**쿼리 파라미터**
 query | string | ✅ | 검색할 책 제목 또는 키워드
 -- | -- | -- | --
-display | number | ❌ | 한 번에 가져올 결과 수 (기본값: 10)
+display | number | ❌ | 한 번에 가져올 결과 수 (기본값: 20)
 start | number | ❌ | 검색 시작 위치 (기본값: 1)
+
+
+**응답 필드**
+필드명 | 타입 | 설명
+-- | -- | --
+title | string | 책 제목
+link | string (URL) | 네이버 책 상세 페이지 링크
+image | string (URL) | 책 표지 썸네일 URL
+author | string | 저자 이름
+publisher | string | 출판사
+pubdate | string | 출판일 (YYYYMMDD)
+description | string | 책 설명 요약
+
 
 
