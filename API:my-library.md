@@ -1,14 +1,22 @@
-
 ## 🗃️ /api/my-library
 
+<br>
+
 ### 설명
-사용자가 생성한 카드들의 썸네일 리스트를 보여주는 API입니다. 책 제목, 썸네일, 좋아요 수 등 간단한 정보만 제공합니다.
+사용자가 생성한 책 카드들을 썸네일 리스트 형태로 조회하는 API입니다.
+React의 MyLibraryPage에서 사용되며, 책을 클릭하면 /api/book/:id로 연결됩니다.
+
+<br>
 
 ### 메서드
 `GET`
 
+<br>
+
 ### 엔드포인트
 `/api/my-library`
+
+<br>
 
 ### 응답 예시
 ```json
@@ -22,3 +30,15 @@
   ...
 ]
 ```
+
+<br>
+
+### 필드 설명
+
+필드명 | 타입 | 설명
+-- | -- | --
+id | string | 책 고유 ID (ISBN)
+title | string | 책 제목
+image_url | string (URL) | 생성된 카드 이미지 주소
+likes | number | 카드 좋아요 수
+
