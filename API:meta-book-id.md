@@ -26,7 +26,7 @@ SNS에서 링크를 공유할 때, OG 메타 태그가 포함된 HTML 페이지�
 
 ### 예시 OG 태그 (응답 HTML 내부)
 
-```
+```html
 <meta property="og:title" content="사피엔스 - 책 카드 뉴스" />
 <meta property="og:description" content="문명의 기원을 추적하는 놀라운 이야기..." />
 <meta property="og:image" content="https://bookcard.site/images/sapiens.png" />
