@@ -3,9 +3,9 @@
 <br>
 
 ### 설명
-책 정보를 입력받아 DB에 저장하고,
-OpenAI GPT를 사용해 책 요약 문장(summary) 을 생성한 뒤,
-DALL·E를 사용해 이미지(image_url) 도 자동 생성하여 카드로 저장하는 API입니다.
+책 정보를 입력받아 DB에 저장하고,<br>
+OpenAI GPT를 사용해 책 요약 문장(summary) 을 생성한 뒤, <br>
+DALL·E를 사용해 이미지(image_url) 도 자동 생성하여 카드로 저장하는 API입니다. <br>
 카드 생성은 하나의 요청으로 모두 처리됩니다.
 
 <br>
