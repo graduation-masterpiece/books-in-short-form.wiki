@@ -45,6 +45,7 @@ GET /api/autocomplete?prefix=검색어
 {
   "error": "Prefix is required"
 }
+```
 
 
 <br>
