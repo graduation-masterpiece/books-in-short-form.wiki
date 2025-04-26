@@ -39,6 +39,8 @@ GET /api/autocomplete?prefix=검색어
 }
 ```
 
+<br>
+
 ### 오류 응답 예시
 
 ```json
@@ -46,7 +48,6 @@ GET /api/autocomplete?prefix=검색어
   "error": "Prefix is required"
 }
 ```
-
 
 <br>
 
