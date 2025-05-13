@@ -41,17 +41,19 @@ PATCH /api/book/123/like
 
 ```json
 {
-  "error": "24시간 내 1회만 가능합니다"
+  "error": "Can only do it once within 24 hours."
 }
 ```
+
 ```
 {
-  "error": "책을 찾을 수 없습니다"
+  "error": "Cannot find the book."
 }
 ```
+
 ```
 {
-  "error": "서버 오류"
+  "error": "Server Error - Likes Increment"
 }
 ```
 
