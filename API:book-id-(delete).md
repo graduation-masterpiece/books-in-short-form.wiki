@@ -39,13 +39,19 @@ DELETE /api/book/123
 ### 오류 응답 예시
 ```json
 {
-  "error": "book_card 삭제 중 오류가 발생했습니다."
+  "error": "An error has occurred during deletion in book_card."
 }
 ```
 
 ```json
 {
-  "error": "book_info 삭제 중 오류가 발생했습니다."
+  "error": "An error has occurred during deletion in book_info."
+}
+```
+
+```json
+{
+  "error": "An error has occurred during deletion in error_reports."
 }
 ```
 
