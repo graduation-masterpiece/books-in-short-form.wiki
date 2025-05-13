@@ -40,6 +40,7 @@ GET /api/naver-search?query=사피엔스&display=5&start=1
       "pubdate": "2015-01-01",
       "description": "문명의 기원을 추적하는 놀라운 이야기..."
     },
+    
     ...
   ]
 }
