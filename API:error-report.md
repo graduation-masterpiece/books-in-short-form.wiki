@@ -20,7 +20,7 @@
 
 ### 요청 예시
 
-```
+```json
 POST /api/error-report
 Content-Type: application/json
 
