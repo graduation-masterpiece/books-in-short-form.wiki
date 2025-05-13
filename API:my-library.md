@@ -27,6 +27,7 @@
     "image_url": "https://...png",
     "likes": 0
   },
+  
   ...
 ]
 ```
