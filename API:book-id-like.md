@@ -45,13 +45,13 @@ PATCH /api/book/123/like
 }
 ```
 
-```
+```json
 {
   "error": "Cannot find the book."
 }
 ```
 
-```
+```json
 {
   "error": "Server Error - Likes Increment"
 }
