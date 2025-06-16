@@ -20,7 +20,7 @@ https://bookcard.site/
 
 - 원하는 도서 요약 후 카드로 보기
 
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/93d3f1c2-8270-4458-be72-3a3b45432ff3" />
+<img width="938" alt="image" src="https://github.com/user-attachments/assets/e738b61d-d256-4de3-b481-2fb01948056b" />
 
 <br>
 
