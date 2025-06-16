@@ -65,7 +65,7 @@ https://bookcard.site/
 
 <br>
 
-1. 죄측의 [My Library] 탭 클릭
+1. 죄측의 [Library] 탭 클릭
 
 <br>
 
