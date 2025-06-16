@@ -36,7 +36,7 @@ https://bookcard.site/
 
 <br>
 
-<img width="600" src="https://github.com/user-attachments/assets/503b2b32-2b21-4c02-afc9-17314734e72e" />
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/24e5e791-29d9-40a2-979c-273d5f6ca260" />
 
 <br>
 
@@ -44,7 +44,7 @@ https://bookcard.site/
 
 <br>
 
-<img width="600" src="https://github.com/user-attachments/assets/ac265ccb-aa08-40d1-9d54-8e4ba223b591" />
+<img width="935" alt="image" src="https://github.com/user-attachments/assets/21a37405-160b-4573-b71f-0dbad90c89c8" />
 
 <br>
 
