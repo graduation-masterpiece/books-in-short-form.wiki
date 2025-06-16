@@ -11,7 +11,7 @@
 
 https://bookcard.site/
 
-<img width="600" alt="스크린샷 2025-04-14 15 29 35" src="https://github.com/user-attachments/assets/1f1a03b6-010c-4cf6-b5db-ca56df0e5e5d" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/ad02c2b0-f73d-488f-836d-46a376ef933b" />
 
 
 ---
@@ -28,7 +28,7 @@ https://bookcard.site/
 
 <br>
 
-<img width="600" src="https://github.com/user-attachments/assets/a534e58a-f94c-4e2e-aef3-9034805de8d2" />
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/1f73f110-559e-469a-b309-1f25fe39a0f7" />
 
 <br>
 
