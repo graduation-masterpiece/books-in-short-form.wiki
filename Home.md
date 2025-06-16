@@ -52,7 +52,7 @@ https://bookcard.site/
 
 <br>
 
-<img width="600" src="https://github.com/user-attachments/assets/b09ce14a-88ae-4d43-a835-4e1ac35f605b" />
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/770bc64e-6e18-4f90-a1ab-d9826d5e0049" />
 
 <br>
 
