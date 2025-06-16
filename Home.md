@@ -61,7 +61,7 @@ https://bookcard.site/
 ---
 
 - 요약한 도서 카드들 다시 보기
-<img width="600" src="https://github.com/user-attachments/assets/7cbf8849-2300-45b8-b670-7c978d5d5be7" />
+<img width="937" alt="image" src="https://github.com/user-attachments/assets/147decad-dcb4-41c8-adc2-e95d96be93ed" />
 
 <br>
 
@@ -69,7 +69,7 @@ https://bookcard.site/
 
 <br>
 
-<img width="600" src="https://github.com/user-attachments/assets/a45fa390-41d6-4604-a232-0f4dc665ac15" />
+<img width="936" alt="image" src="https://github.com/user-attachments/assets/bb62ca7c-94f0-4dfc-b554-eca6e788b422" />
 
 <br>
 
@@ -77,7 +77,7 @@ https://bookcard.site/
 
 <br>
 
-<img width="600" src="https://github.com/user-attachments/assets/96618021-6844-4d6e-b38d-9d82c7bd41db" />
+<img width="936" alt="image" src="https://github.com/user-attachments/assets/d13831cb-102c-4a02-b4f4-e3308d884490" />
 
 <br>
 
@@ -85,7 +85,7 @@ https://bookcard.site/
 
 <br>
 
-<img width="600" src="https://github.com/user-attachments/assets/6367f3a0-1a13-4acc-8e2d-8a8ade857103" />
+<img width="931" alt="image" src="https://github.com/user-attachments/assets/9263fa1b-320f-4e67-8c59-00cd4a260fc6" />
 
 <br>
 
@@ -103,7 +103,7 @@ https://bookcard.site/
 
 <br>
 
-<img width="600" src="https://github.com/user-attachments/assets/402bfbe7-4266-4ec1-aa68-02364ded88fb" />
+<img width="936" alt="image" src="https://github.com/user-attachments/assets/bb62ca7c-94f0-4dfc-b554-eca6e788b422" />
 
 <br>
 
